@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+pandas>=2.2
+numpy
+selenium
+lxml
+chromedriver-autoinstaller
+python-dotenv
+s3fs
+boto3
+psycopg[binary,pool]>=3.1
+SQLAlchemy>=2.0

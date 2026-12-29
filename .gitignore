@@ -1,0 +1,35 @@
+# Secrets and keys
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+.aws/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+kazi-env/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Scraper output and logs
+*.csv
+logs/
+*.log
+
+# Airflow local state
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+standalone_admin_password.txt
+
+# IDE and OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
